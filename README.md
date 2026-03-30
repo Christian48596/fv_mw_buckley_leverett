@@ -19,6 +19,7 @@ No external reference curve is plotted.
 - `fv_mw_buckley_leverett.py`
 - `requirements.txt`
 - `README.md`
+- `LICENSE`
 
 ## Installation
 
